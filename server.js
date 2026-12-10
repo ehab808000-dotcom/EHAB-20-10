@@ -17,9 +17,9 @@ import path from "path";
 import http from "http";
 import https from "https";
 import { fileURLToPath } from "url";
+import { DatabaseSync } from "node:sqlite";
 import TelegramBot from "node-telegram-bot-api";
 import fetch from "node-fetch";
-import Database from "better-sqlite3";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
