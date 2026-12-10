@@ -1,20 +1,17 @@
 {
-  "name": "ibn-al-yemen-ehab-vps",
+  "name": "ehab-ibn-al-yemen-host",
   "version": "1.0.0",
-  "description": "Unified hosting panel and Telegram bot manager for Python, Node.js, PHP, and static web apps",
   "type": "module",
-  "main": "index.js",
-  "scripts": {
-    "start": "node index.js",
-    "dev": "node --watch index.js"
-  },
+  "main": "server.js",
   "engines": {
-    "node": ">=20.0.0"
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node server.js"
   },
   "dependencies": {
     "adm-zip": "^0.5.16",
     "archiver": "^7.0.1",
-    "better-sqlite3": "^11.7.0",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
