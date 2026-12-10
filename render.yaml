@@ -1,0 +1,49 @@
+services:
+  - type: web
+    name: ehab-90
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: HOST
+        value: 0.0.0.0
+      - key: PUBLIC_BASE_URL
+        value: https://ehab-90.onrender.com
+      - key: BASE_DOMAIN
+        value: onrender.com
+      - key: DATA_DIR
+        value: /opt/render/project/src/data
+      - key: PYTHON_BIN
+        value: python3
+      - key: NPM_BIN
+        value: npm
+      - key: BOT_ID
+        value: "9077723834"
+      - key: USER_BOT
+        value: SERVERHOSTING2BOT
+      - key: ADMIN_HANDLE
+        value: Y_20_20
+      - key: ADMIN_ID
+        value: "1002670694"
+      - key: OWNER_ID
+        value: "1002670694"
+      - key: CHANNEL_EHAB_ME
+        value: "1002670694"
+      - key: CHANNEL_EHAB_LINK
+        value: https://t.me/ehabsms7
+      - key: BOT_TOKEN
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_USERNAME
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: VIRUSTOTAL_API_KEY
+        sync: false
